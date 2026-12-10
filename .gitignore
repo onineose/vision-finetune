@@ -1,0 +1,14 @@
+__pycache__/
+.venv/
+.runtime/
+.pip-temp/
+data/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.npz
+*.tar.gz
+*.tgz
+*.zip
+.env
