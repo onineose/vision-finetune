@@ -1,0 +1,12 @@
+variant: v1
+dataset: pet
+model: torchvision.resnet18
+pretrained: false
+epochs: 100
+seeds: [42, 123, 2026]
+batch_size: 64
+learning_rate: 0.05
+optimizer: sgd
+momentum: 0.9
+weight_decay: 0.0005
+warmup_epochs: 5

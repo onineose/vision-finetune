@@ -1,0 +1,19 @@
+variant: v4
+model: vit_base_patch16_224.augreg_in21k_ft_in1k
+ranks:
+  pet: [4, 8, 16]
+  flowers: [8]
+epochs: 15
+seeds: [42, 123, 2026]
+batch_size: 32
+gradient_accumulation_steps: 2
+gradient_checkpointing: true
+target_modules: [qkv]
+alpha: 16
+lora_dropout: 0.1
+drop_path_rate: 0.1
+label_smoothing: 0.1
+learning_rate: 0.001
+optimizer: adamw
+weight_decay: 0.05
+warmup_epochs: 1

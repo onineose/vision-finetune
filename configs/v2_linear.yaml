@@ -1,0 +1,11 @@
+variant: v2
+datasets: [pet, flowers]
+model: vit_base_patch16_224.augreg_in21k_ft_in1k
+pools: [cls, patch]
+epochs: 30
+seeds: [42, 123, 2026]
+feature_batch_size: 32
+head_batch_size: 128
+learning_rate: 0.001
+optimizer: adamw
+weight_decay: 0.05
